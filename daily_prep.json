@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:52:04.077954+09:00",
+  "generated_at": "2026-12-04T12:57:04.081176+09:00",
   "date": "2026-12-04",
   "complete": true,
   "missing": [],
@@ -39,8 +39,8 @@
       "sl_exact": 2573.4,
       "sl_order": 2573.0,
       "tick": 0.5,
-      "last_price": 2559.5,
-      "last_price_time_min": 755,
+      "last_price": 2549.0,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": true,
       "entry_warn_below_zenba_low": true,
@@ -50,7 +50,8 @@
       "pm_high": 2574.0,
       "pm_closes": {
         "750": 2562.0,
-        "755": 2559.5
+        "755": 2550.5,
+        "760": 2549.0
       },
       "優先順位": 1
     },
@@ -89,8 +90,8 @@
       "sl_exact": 2214.0,
       "sl_order": 2214.0,
       "tick": 0.5,
-      "last_price": 2179.0,
-      "last_price_time_min": 755,
+      "last_price": 2175.0,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": true,
       "entry_warn_below_zenba_low": true,
@@ -100,7 +101,8 @@
       "pm_high": 2207.0,
       "pm_closes": {
         "750": 2197.0,
-        "755": 2179.0
+        "755": 2173.0,
+        "760": 2175.0
       },
       "優先順位": 2
     },
@@ -139,8 +141,8 @@
       "sl_exact": 1608.3,
       "sl_order": 1608.0,
       "tick": 0.5,
-      "last_price": 1586.0,
-      "last_price_time_min": 755,
+      "last_price": 1577.5,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": true,
       "entry_warn_below_zenba_low": true,
@@ -150,7 +152,8 @@
       "pm_high": 1595.5,
       "pm_closes": {
         "750": 1589.5,
-        "755": 1586.0
+        "755": 1580.5,
+        "760": 1577.5
       },
       "優先順位": 3
     },
@@ -189,8 +192,8 @@
       "sl_exact": 3291.0,
       "sl_order": 3291.0,
       "tick": 1.0,
-      "last_price": 3289.0,
-      "last_price_time_min": 755,
+      "last_price": 3284.0,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": true,
       "entry_warn_below_zenba_low": true,
@@ -200,7 +203,8 @@
       "pm_high": 3293.0,
       "pm_closes": {
         "750": 3291.0,
-        "755": 3289.0
+        "755": 3288.0,
+        "760": 3284.0
       },
       "優先順位": 4
     },
@@ -239,8 +243,8 @@
       "sl_exact": 8106.6,
       "sl_order": 8106.0,
       "tick": 1.0,
-      "last_price": 8094.0,
-      "last_price_time_min": 755,
+      "last_price": 8062.0,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": true,
       "entry_warn_below_zenba_low": true,
@@ -250,7 +254,8 @@
       "pm_high": 8112.0,
       "pm_closes": {
         "750": 8105.0,
-        "755": 8094.0
+        "755": 8079.0,
+        "760": 8062.0
       },
       "優先順位": 5
     },
@@ -289,8 +294,8 @@
       "sl_exact": 2171.4,
       "sl_order": 2171.0,
       "tick": 0.5,
-      "last_price": 2125.5,
-      "last_price_time_min": 755,
+      "last_price": 2109.0,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": true,
       "entry_warn_below_zenba_low": true,
@@ -300,7 +305,8 @@
       "pm_high": 2139.5,
       "pm_closes": {
         "750": 2134.0,
-        "755": 2125.5
+        "755": 2113.5,
+        "760": 2109.0
       },
       "優先順位": 6
     },
@@ -339,10 +345,10 @@
       "sl_exact": 3153.4,
       "sl_order": 3153.0,
       "tick": 1.0,
-      "last_price": 3154.0,
-      "last_price_time_min": 755,
+      "last_price": 3146.0,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
-      "entry_block": false,
+      "entry_block": true,
       "entry_warn_below_zenba_low": true,
       "has_1130_bar": true,
       "value_approx_jpy": 17304872775,
@@ -350,7 +356,8 @@
       "pm_high": 3160.0,
       "pm_closes": {
         "750": 3157.0,
-        "755": 3154.0
+        "755": 3151.0,
+        "760": 3146.0
       },
       "優先順位": 7
     },
@@ -389,18 +396,19 @@
       "sl_exact": 587.8,
       "sl_order": 587.7,
       "tick": 0.1,
-      "last_price": 603.6,
-      "last_price_time_min": 755,
+      "last_price": 602.8,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": false,
       "entry_warn_below_zenba_low": false,
       "has_1130_bar": true,
       "value_approx_jpy": 16581444340,
-      "day_high": 603.8,
-      "pm_high": 603.8,
+      "day_high": 604.0,
+      "pm_high": 604.0,
       "pm_closes": {
         "750": 602.6,
-        "755": 603.6
+        "755": 603.1,
+        "760": 602.8
       },
       "優先順位": 8
     },
@@ -439,8 +447,8 @@
       "sl_exact": 1374.6,
       "sl_order": 1374.5,
       "tick": 0.5,
-      "last_price": 1343.5,
-      "last_price_time_min": 755,
+      "last_price": 1333.0,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": true,
       "entry_warn_below_zenba_low": true,
@@ -450,7 +458,8 @@
       "pm_high": 1357.0,
       "pm_closes": {
         "750": 1350.0,
-        "755": 1343.5
+        "755": 1341.0,
+        "760": 1333.0
       },
       "優先順位": 9
     },
@@ -489,18 +498,19 @@
       "sl_exact": 5341.6,
       "sl_order": 5341.0,
       "tick": 1.0,
-      "last_price": 5451.0,
-      "last_price_time_min": 755,
+      "last_price": 5452.0,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": false,
       "entry_warn_below_zenba_low": false,
       "has_1130_bar": true,
       "value_approx_jpy": 7642018225,
       "day_high": 5464.0,
-      "pm_high": 5453.0,
+      "pm_high": 5457.0,
       "pm_closes": {
         "750": 5448.0,
-        "755": 5451.0
+        "755": 5454.0,
+        "760": 5452.0
       },
       "優先順位": 10
     },
@@ -539,8 +549,8 @@
       "sl_exact": 6563.8,
       "sl_order": 6563.0,
       "tick": 1.0,
-      "last_price": 6468.0,
-      "last_price_time_min": 755,
+      "last_price": 6443.0,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": true,
       "entry_warn_below_zenba_low": true,
@@ -550,7 +560,8 @@
       "pm_high": 6491.0,
       "pm_closes": {
         "750": 6477.0,
-        "755": 6468.0
+        "755": 6468.0,
+        "760": 6443.0
       },
       "優先順位": 11
     },
@@ -589,8 +600,8 @@
       "sl_exact": 1709.3,
       "sl_order": 1709.0,
       "tick": 0.5,
-      "last_price": 1707.5,
-      "last_price_time_min": 755,
+      "last_price": 1704.0,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": true,
       "entry_warn_below_zenba_low": true,
@@ -600,7 +611,8 @@
       "pm_high": 1711.5,
       "pm_closes": {
         "750": 1711.5,
-        "755": 1707.5
+        "755": 1707.0,
+        "760": 1704.0
       },
       "優先順位": 12
     },
@@ -639,18 +651,19 @@
       "sl_exact": 2118.8,
       "sl_order": 2118.5,
       "tick": 0.5,
-      "last_price": 2128.0,
-      "last_price_time_min": 755,
+      "last_price": 2124.0,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": false,
-      "entry_warn_below_zenba_low": false,
+      "entry_warn_below_zenba_low": true,
       "has_1130_bar": true,
       "value_approx_jpy": 3756316400,
       "day_high": 2171.5,
       "pm_high": 2131.5,
       "pm_closes": {
         "750": 2130.0,
-        "755": 2128.0
+        "755": 2125.5,
+        "760": 2124.0
       },
       "優先順位": 13
     },
@@ -689,18 +702,19 @@
       "sl_exact": 3114.5,
       "sl_order": 3114.0,
       "tick": 1.0,
-      "last_price": 3133.0,
-      "last_price_time_min": 755,
+      "last_price": 3124.0,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": false,
-      "entry_warn_below_zenba_low": false,
+      "entry_warn_below_zenba_low": true,
       "has_1130_bar": true,
       "value_approx_jpy": 3542448575,
       "day_high": 3171.0,
       "pm_high": 3140.0,
       "pm_closes": {
         "750": 3137.0,
-        "755": 3133.0
+        "755": 3126.0,
+        "760": 3124.0
       },
       "優先順位": 14
     },
@@ -739,18 +753,19 @@
       "sl_exact": 4309.9,
       "sl_order": 4309.0,
       "tick": 1.0,
-      "last_price": 4375.0,
-      "last_price_time_min": 755,
+      "last_price": 4382.0,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": false,
       "entry_warn_below_zenba_low": false,
       "has_1130_bar": true,
       "value_approx_jpy": 3480996725,
-      "day_high": 4379.0,
-      "pm_high": 4379.0,
+      "day_high": 4382.0,
+      "pm_high": 4382.0,
       "pm_closes": {
         "750": 4377.0,
-        "755": 4375.0
+        "755": 4377.0,
+        "760": 4382.0
       },
       "優先順位": 15
     },
@@ -789,18 +804,19 @@
       "sl_exact": 7111.2,
       "sl_order": 7111.0,
       "tick": 1.0,
-      "last_price": 7305.0,
-      "last_price_time_min": 755,
+      "last_price": 7297.0,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": false,
       "entry_warn_below_zenba_low": false,
       "has_1130_bar": true,
       "value_approx_jpy": 3266053900,
       "day_high": 7308.0,
-      "pm_high": 7305.0,
+      "pm_high": 7306.0,
       "pm_closes": {
         "750": 7300.0,
-        "755": 7305.0
+        "755": 7294.0,
+        "760": 7297.0
       },
       "優先順位": 16
     },
@@ -840,17 +856,18 @@
       "sl_order": 143.8,
       "tick": 0.1,
       "last_price": 144.6,
-      "last_price_time_min": 755,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": false,
       "entry_warn_below_zenba_low": false,
       "has_1130_bar": true,
       "value_approx_jpy": 2531585562,
       "day_high": 145.9,
-      "pm_high": 144.7,
+      "pm_high": 144.8,
       "pm_closes": {
         "750": 144.7,
-        "755": 144.6
+        "755": 144.8,
+        "760": 144.6
       },
       "優先順位": 17
     },
@@ -889,18 +906,19 @@
       "sl_exact": 1815.5,
       "sl_order": 1815.0,
       "tick": 0.5,
-      "last_price": 1835.0,
-      "last_price_time_min": 755,
+      "last_price": 1833.5,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": false,
       "entry_warn_below_zenba_low": false,
       "has_1130_bar": true,
       "value_approx_jpy": 2372436025,
       "day_high": 1847.0,
-      "pm_high": 1835.5,
+      "pm_high": 1836.0,
       "pm_closes": {
         "750": 1833.5,
-        "755": 1835.0
+        "755": 1833.5,
+        "760": 1833.5
       },
       "優先順位": 18
     },
@@ -939,8 +957,8 @@
       "sl_exact": 4915.1,
       "sl_order": 4915.0,
       "tick": 1.0,
-      "last_price": 4957.0,
-      "last_price_time_min": 755,
+      "last_price": 4946.0,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": false,
       "entry_warn_below_zenba_low": false,
@@ -950,7 +968,8 @@
       "pm_high": 4962.0,
       "pm_closes": {
         "750": 4960.0,
-        "755": 4957.0
+        "755": 4950.0,
+        "760": 4946.0
       },
       "優先順位": 19
     },
@@ -989,8 +1008,8 @@
       "sl_exact": 7124.1,
       "sl_order": 7124.0,
       "tick": 1.0,
-      "last_price": 7083.0,
-      "last_price_time_min": 755,
+      "last_price": 7072.0,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": true,
       "entry_warn_below_zenba_low": true,
@@ -1000,7 +1019,8 @@
       "pm_high": 7113.0,
       "pm_closes": {
         "750": 7117.0,
-        "755": 7083.0
+        "755": 7079.0,
+        "760": 7072.0
       },
       "優先順位": 20
     },
@@ -1039,8 +1059,8 @@
       "sl_exact": 4004.4,
       "sl_order": 4004.0,
       "tick": 1.0,
-      "last_price": 3971.0,
-      "last_price_time_min": 755,
+      "last_price": 3965.0,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": true,
       "entry_warn_below_zenba_low": true,
@@ -1050,7 +1070,8 @@
       "pm_high": 4008.0,
       "pm_closes": {
         "750": 3975.0,
-        "755": 3971.0
+        "755": 3966.0,
+        "760": 3965.0
       },
       "優先順位": 21
     },
@@ -1089,8 +1110,8 @@
       "sl_exact": 8051.6,
       "sl_order": 8051.0,
       "tick": 1.0,
-      "last_price": 7991.0,
-      "last_price_time_min": 755,
+      "last_price": 7968.0,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": true,
       "entry_warn_below_zenba_low": true,
@@ -1100,7 +1121,8 @@
       "pm_high": 8014.0,
       "pm_closes": {
         "750": 7999.0,
-        "755": 7991.0
+        "755": 7979.0,
+        "760": 7968.0
       },
       "優先順位": 22
     },
@@ -1139,18 +1161,19 @@
       "sl_exact": 1931.2,
       "sl_order": 1931.0,
       "tick": 0.5,
-      "last_price": 1936.5,
-      "last_price_time_min": 755,
+      "last_price": 1937.5,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": false,
-      "entry_warn_below_zenba_low": true,
+      "entry_warn_below_zenba_low": false,
       "has_1130_bar": true,
       "value_approx_jpy": 1347873512,
       "day_high": 1964.5,
       "pm_high": 1939.0,
       "pm_closes": {
         "750": 1938.0,
-        "755": 1936.5
+        "755": 1937.5,
+        "760": 1937.5
       },
       "優先順位": 23
     },
@@ -1189,8 +1212,8 @@
       "sl_exact": 3962.0,
       "sl_order": 3961.0,
       "tick": 1.0,
-      "last_price": 3989.0,
-      "last_price_time_min": 755,
+      "last_price": 3988.0,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": false,
       "entry_warn_below_zenba_low": false,
@@ -1200,7 +1223,8 @@
       "pm_high": 3992.0,
       "pm_closes": {
         "750": 3988.0,
-        "755": 3989.0
+        "755": 3989.0,
+        "760": 3988.0
       },
       "優先順位": 24
     },
@@ -1239,8 +1263,8 @@
       "sl_exact": 1839.9,
       "sl_order": 1839.5,
       "tick": 0.5,
-      "last_price": 1855.0,
-      "last_price_time_min": 755,
+      "last_price": 1853.0,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": false,
       "entry_warn_below_zenba_low": false,
@@ -1250,7 +1274,8 @@
       "pm_high": 1856.5,
       "pm_closes": {
         "750": 1855.5,
-        "755": 1855.0
+        "755": 1853.0,
+        "760": 1853.0
       },
       "優先順位": 25
     },
@@ -1289,18 +1314,19 @@
       "sl_exact": 1315.0,
       "sl_order": 1315.0,
       "tick": 0.5,
-      "last_price": 1325.0,
-      "last_price_time_min": 755,
+      "last_price": 1327.0,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": false,
       "entry_warn_below_zenba_low": false,
       "has_1130_bar": true,
       "value_approx_jpy": 524192475,
       "day_high": 1337.0,
-      "pm_high": 1326.0,
+      "pm_high": 1327.5,
       "pm_closes": {
         "750": 1326.0,
-        "755": 1325.0
+        "755": 1326.5,
+        "760": 1327.0
       },
       "優先順位": 26
     },
@@ -1339,18 +1365,19 @@
       "sl_exact": 4869.2,
       "sl_order": 4869.0,
       "tick": 1.0,
-      "last_price": 4965.0,
-      "last_price_time_min": 755,
+      "last_price": 4974.0,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": false,
       "entry_warn_below_zenba_low": false,
       "has_1130_bar": true,
       "value_approx_jpy": 446838700,
-      "day_high": 4972.0,
-      "pm_high": 4965.0,
+      "day_high": 4974.0,
+      "pm_high": 4974.0,
       "pm_closes": {
         "750": 4956.0,
-        "755": 4965.0
+        "755": 4973.0,
+        "760": 4974.0
       },
       "優先順位": 27
     },
@@ -1389,18 +1416,19 @@
       "sl_exact": 3261.1,
       "sl_order": 3261.0,
       "tick": 1.0,
-      "last_price": 3310.0,
-      "last_price_time_min": 755,
+      "last_price": 3312.0,
+      "last_price_time_min": 760,
       "last_price_in_order_window": true,
       "entry_block": false,
       "entry_warn_below_zenba_low": false,
       "has_1130_bar": true,
       "value_approx_jpy": 129556850,
       "day_high": 3321.0,
-      "pm_high": 3310.0,
+      "pm_high": 3312.0,
       "pm_closes": {
         "750": 3307.0,
-        "755": 3310.0
+        "755": 3311.0,
+        "760": 3312.0
       },
       "優先順位": 28
     }
