@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T08:55:02.590011+09:00",
-  "prev_close_date": "2026-12-03",
+  "generated_at": "2026-12-04T20:39:08.074120+09:00",
+  "prev_close_date": "2026-12-04",
   "band_pct": [
     0.035,
     0.05
@@ -10,34 +10,34 @@
     {
       "code4": "5803",
       "name": "フジクラ",
-      "prev_close": 2597.5,
-      "prev_close_date": "2026-12-03",
-      "band_low_raw": 2688.41,
-      "band_high_raw": 2727.38,
-      "band_low": 2688.5,
-      "band_high": 2727.0,
+      "prev_close": 2468.0,
+      "prev_close_date": "2026-12-04",
+      "band_low_raw": 2554.38,
+      "band_high_raw": 2591.4,
+      "band_low": 2554.5,
+      "band_high": 2591.0,
       "tick": 0.5
     },
     {
       "code4": "6723",
       "name": "ルネサス",
-      "prev_close": 2958.5,
-      "prev_close_date": "2026-12-03",
-      "band_low_raw": 3062.05,
-      "band_high_raw": 3106.43,
-      "band_low": 3063.0,
-      "band_high": 3106.0,
+      "prev_close": 2809.5,
+      "prev_close_date": "2026-12-04",
+      "band_low_raw": 2907.83,
+      "band_high_raw": 2949.97,
+      "band_low": 2908.0,
+      "band_high": 2949.5,
       "tick": 0.5
     },
     {
       "code4": "6981",
       "name": "村田製作所",
-      "prev_close": 5912.0,
-      "prev_close_date": "2026-12-03",
-      "band_low_raw": 6118.92,
-      "band_high_raw": 6207.6,
-      "band_low": 6119.0,
-      "band_high": 6207.0,
+      "prev_close": 5618.0,
+      "prev_close_date": "2026-12-04",
+      "band_low_raw": 5814.63,
+      "band_high_raw": 5898.9,
+      "band_low": 5815.0,
+      "band_high": 5898.0,
       "tick": 1.0
     }
   ]
