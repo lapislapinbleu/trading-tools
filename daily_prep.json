@@ -1,8 +1,14 @@
 {
-  "generated_at": "2026-12-17T22:50:33.042730+09:00",
+  "generated_at": "2026-12-17T23:13:16.705610+09:00",
   "date": "2026-12-17",
-  "complete": true,
-  "missing": [],
+  "complete": false,
+  "missing": [
+    {
+      "code4": "5105",
+      "name": "TOYO TIRE",
+      "reason": "データ取得なし"
+    }
+  ],
   "stocks": [
     {
       "code4": "5803",
@@ -1178,57 +1184,6 @@
       "優先順位": 23
     },
     {
-      "code4": "5105",
-      "name": "TOYO TIRE",
-      "区分": "黄",
-      "sector": "ゴム",
-      "financial": false,
-      "no_market_order": false,
-      "前引け値": 4126.0,
-      "前場安値": 4095.0,
-      "前場高値": 4130.0,
-      "atr14": 5.36,
-      "hist_1130": 0.3387,
-      "gc_state": "正",
-      "d1_sign": "-",
-      "d2_sign": "-",
-      "momentum_hint": 0.3387,
-      "gc_price": 4121.26,
-      "mom_price": 4126.57,
-      "decision_price": 4126.57,
-      "needs_mom_check": true,
-      "signal_1130": 1.5588,
-      "ema12_1130": 4123.7478,
-      "ema26_1130": 4121.8503,
-      "shares": 200,
-      "sl": 4082.6,
-      "tp": 4373.6,
-      "trail_trigger": 4187.9,
-      "risk_jpy": 8676,
-      "notional_jpy": 825200,
-      "tradable": true,
-      "atr_confirm": 5.64,
-      "sl_basis": "12:30確認足",
-      "sl_exact": 4082.6,
-      "sl_order": 4082.0,
-      "tick": 1.0,
-      "last_price": 4127.0,
-      "last_price_time_min": 920,
-      "last_price_in_order_window": false,
-      "entry_block": null,
-      "entry_warn_below_zenba_low": null,
-      "has_1130_bar": true,
-      "value_approx_jpy": 632437025,
-      "day_high": 4188.0,
-      "pm_high": 4188.0,
-      "pm_closes": {
-        "750": 4131.0,
-        "755": 4130.0,
-        "760": 4131.0
-      },
-      "優先順位": 24
-    },
-    {
       "code4": "5110",
       "name": "住友ゴム",
       "区分": "黄",
@@ -1277,7 +1232,7 @@
         "755": 1960.0,
         "760": 1961.5
       },
-      "優先順位": 25
+      "優先順位": 24
     },
     {
       "code4": "9301",
@@ -1328,7 +1283,7 @@
         "755": 1304.5,
         "760": 1304.0
       },
-      "優先順位": 26
+      "優先順位": 25
     },
     {
       "code4": "9364",
@@ -1379,7 +1334,7 @@
         "755": 4872.0,
         "760": 4866.0
       },
-      "優先順位": 27
+      "優先順位": 26
     },
     {
       "code4": "9302",
@@ -1430,7 +1385,7 @@
         "755": 3268.0,
         "760": 3269.0
       },
-      "優先順位": 28
+      "優先順位": 27
     }
   ]
 }
