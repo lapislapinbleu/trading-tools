@@ -1,14 +1,8 @@
 {
-  "generated_at": "2026-12-18T18:19:24.535507+09:00",
+  "generated_at": "2026-12-18T18:40:44.307385+09:00",
   "date": "2026-12-18",
-  "complete": false,
-  "missing": [
-    {
-      "code4": "5802",
-      "name": "住友電工",
-      "reason": "データ取得なし"
-    }
-  ],
+  "complete": true,
+  "missing": [],
   "stocks": [
     {
       "code4": "5803",
@@ -51,7 +45,7 @@
       "entry_block": null,
       "entry_warn_below_zenba_low": null,
       "has_1130_bar": true,
-      "value_approx_jpy": 93630751950,
+      "value_approx_jpy": 77767395825,
       "day_high": 2515.0,
       "pm_high": 2443.5,
       "pm_closes": {
@@ -72,18 +66,18 @@
       "前場安値": 2113.0,
       "前場高値": 2214.5,
       "atr14": 16.68,
-      "hist_1130": -5.1622,
+      "hist_1130": -5.1372,
       "gc_state": "負",
       "d1_sign": "+",
       "d2_sign": "+",
-      "momentum_hint": -5.1622,
-      "gc_price": 2192.63,
-      "mom_price": 2111.74,
-      "decision_price": 2192.63,
+      "momentum_hint": -5.1372,
+      "gc_price": 2192.38,
+      "mom_price": 2111.88,
+      "decision_price": 2192.38,
       "needs_mom_check": false,
-      "signal_1130": -2.0815,
-      "ema12_1130": 2134.6444,
-      "ema26_1130": 2141.8881,
+      "signal_1130": -2.0806,
+      "ema12_1130": 2134.6813,
+      "ema26_1130": 2141.8991,
       "shares": 400,
       "sl": 2096.3,
       "tp": 2248.8,
@@ -102,7 +96,7 @@
       "entry_block": null,
       "entry_warn_below_zenba_low": null,
       "has_1130_bar": true,
-      "value_approx_jpy": 57322720625,
+      "value_approx_jpy": 48705220988,
       "day_high": 2214.5,
       "pm_high": 2140.0,
       "pm_closes": {
@@ -153,7 +147,7 @@
       "entry_block": null,
       "entry_warn_below_zenba_low": null,
       "has_1130_bar": true,
-      "value_approx_jpy": 55804684688,
+      "value_approx_jpy": 43752967188,
       "day_high": 3047.0,
       "pm_high": 3008.0,
       "pm_closes": {
@@ -162,57 +156,6 @@
         "760": 3001.0
       },
       "優先順位": 3
-    },
-    {
-      "code4": "8411",
-      "name": "みずほ",
-      "区分": "緑",
-      "sector": "銀行",
-      "financial": true,
-      "no_market_order": false,
-      "前引け値": 7338.0,
-      "前場安値": 7308.0,
-      "前場高値": 7471.0,
-      "atr14": 20.43,
-      "hist_1130": -7.1116,
-      "gc_state": "負",
-      "d1_sign": "-",
-      "d2_sign": "+",
-      "momentum_hint": -7.1116,
-      "gc_price": 7443.9,
-      "mom_price": 7332.46,
-      "decision_price": 7443.9,
-      "needs_mom_check": false,
-      "signal_1130": 12.5455,
-      "ema12_1130": 7349.7019,
-      "ema26_1130": 7344.2679,
-      "shares": 100,
-      "sl": 7286.0,
-      "tp": 7778.3,
-      "trail_trigger": 7448.1,
-      "risk_jpy": 5201,
-      "notional_jpy": 733800,
-      "tradable": true,
-      "atr_confirm": 20.29,
-      "sl_basis": "12:30確認足",
-      "sl_exact": 7286.0,
-      "sl_order": 7285.0,
-      "tick": 1.0,
-      "last_price": 7323.0,
-      "last_price_time_min": 920,
-      "last_price_in_order_window": false,
-      "entry_block": null,
-      "entry_warn_below_zenba_low": null,
-      "has_1130_bar": true,
-      "value_approx_jpy": 34264848425,
-      "day_high": 7471.0,
-      "pm_high": 7344.0,
-      "pm_closes": {
-        "750": 7319.0,
-        "755": 7338.0,
-        "760": 7332.0
-      },
-      "優先順位": 4
     },
     {
       "code4": "5016",
@@ -255,13 +198,64 @@
       "entry_block": null,
       "entry_warn_below_zenba_low": null,
       "has_1130_bar": true,
-      "value_approx_jpy": 29759787750,
+      "value_approx_jpy": 24775793362,
       "day_high": 2044.0,
       "pm_high": 1987.5,
       "pm_closes": {
         "750": 1983.0,
         "755": 1979.0,
         "760": 1976.0
+      },
+      "優先順位": 4
+    },
+    {
+      "code4": "8411",
+      "name": "みずほ",
+      "区分": "緑",
+      "sector": "銀行",
+      "financial": true,
+      "no_market_order": false,
+      "前引け値": 7338.0,
+      "前場安値": 7308.0,
+      "前場高値": 7471.0,
+      "atr14": 20.43,
+      "hist_1130": -7.1114,
+      "gc_state": "負",
+      "d1_sign": "-",
+      "d2_sign": "+",
+      "momentum_hint": -7.1114,
+      "gc_price": 7443.89,
+      "mom_price": 7332.46,
+      "decision_price": 7443.89,
+      "needs_mom_check": false,
+      "signal_1130": 12.5448,
+      "ema12_1130": 7349.7019,
+      "ema26_1130": 7344.2684,
+      "shares": 100,
+      "sl": 7286.0,
+      "tp": 7778.3,
+      "trail_trigger": 7448.1,
+      "risk_jpy": 5201,
+      "notional_jpy": 733800,
+      "tradable": true,
+      "atr_confirm": 20.29,
+      "sl_basis": "12:30確認足",
+      "sl_exact": 7286.0,
+      "sl_order": 7285.0,
+      "tick": 1.0,
+      "last_price": 7323.0,
+      "last_price_time_min": 920,
+      "last_price_in_order_window": false,
+      "entry_block": null,
+      "entry_warn_below_zenba_low": null,
+      "has_1130_bar": true,
+      "value_approx_jpy": 24698147075,
+      "day_high": 7471.0,
+      "pm_high": 7344.0,
+      "pm_closes": {
+        "750": 7319.0,
+        "755": 7338.0,
+        "760": 7332.0
       },
       "優先順位": 5
     },
@@ -306,7 +300,7 @@
       "entry_block": null,
       "entry_warn_below_zenba_low": null,
       "has_1130_bar": true,
-      "value_approx_jpy": 29291009500,
+      "value_approx_jpy": 21241330638,
       "day_high": 2940.5,
       "pm_high": 2904.0,
       "pm_closes": {
@@ -368,6 +362,57 @@
       "優先順位": 7
     },
     {
+      "code4": "5802",
+      "name": "住友電工",
+      "区分": "緑",
+      "sector": "非鉄金属",
+      "financial": false,
+      "no_market_order": false,
+      "前引け値": 1521.0,
+      "前場安値": 1509.5,
+      "前場高値": 1557.0,
+      "atr14": 7.68,
+      "hist_1130": -0.9417,
+      "gc_state": "負",
+      "d1_sign": "+",
+      "d2_sign": "+",
+      "momentum_hint": -0.9417,
+      "gc_price": 1529.49,
+      "mom_price": 1514.73,
+      "decision_price": 1529.49,
+      "needs_mom_check": false,
+      "signal_1130": -2.1803,
+      "ema12_1130": 1520.5792,
+      "ema26_1130": 1523.7012,
+      "shares": 600,
+      "sl": 1501.8,
+      "tp": 1612.3,
+      "trail_trigger": 1543.8,
+      "risk_jpy": 11507,
+      "notional_jpy": 912600,
+      "tradable": true,
+      "atr_confirm": 7.75,
+      "sl_basis": "12:30確認足",
+      "sl_exact": 1501.8,
+      "sl_order": 1501.5,
+      "tick": 0.5,
+      "last_price": 1524.0,
+      "last_price_time_min": 920,
+      "last_price_in_order_window": false,
+      "entry_block": null,
+      "entry_warn_below_zenba_low": null,
+      "has_1130_bar": true,
+      "value_approx_jpy": 12652344038,
+      "day_high": 1557.0,
+      "pm_high": 1530.0,
+      "pm_closes": {
+        "750": 1528.5,
+        "755": 1527.5,
+        "760": 1521.5
+      },
+      "優先順位": 8
+    },
+    {
       "code4": "8725",
       "name": "MS&AD",
       "区分": "緑",
@@ -408,7 +453,7 @@
       "entry_block": null,
       "entry_warn_below_zenba_low": null,
       "has_1130_bar": true,
-      "value_approx_jpy": 10786535275,
+      "value_approx_jpy": 7895073125,
       "day_high": 5063.0,
       "pm_high": 5063.0,
       "pm_closes": {
@@ -416,7 +461,7 @@
         "755": 5056.0,
         "760": 5060.0
       },
-      "優先順位": 8
+      "優先順位": 9
     },
     {
       "code4": "5706",
@@ -459,64 +504,13 @@
       "entry_block": null,
       "entry_warn_below_zenba_low": null,
       "has_1130_bar": true,
-      "value_approx_jpy": 9175203700,
+      "value_approx_jpy": 7606934200,
       "day_high": 1314.0,
       "pm_high": 1273.5,
       "pm_closes": {
         "750": 1272.5,
         "755": 1268.5,
         "760": 1265.5
-      },
-      "優先順位": 9
-    },
-    {
-      "code4": "8308",
-      "name": "りそな",
-      "区分": "緑",
-      "sector": "銀行",
-      "financial": true,
-      "no_market_order": false,
-      "前引け値": 1913.5,
-      "前場安値": 1910.0,
-      "前場高値": 1947.0,
-      "atr14": 5.07,
-      "hist_1130": -1.6843,
-      "gc_state": "負",
-      "d1_sign": "-",
-      "d2_sign": "-",
-      "momentum_hint": -1.6843,
-      "gc_price": 1939.39,
-      "mom_price": 1913.0,
-      "decision_price": 1939.39,
-      "needs_mom_check": false,
-      "signal_1130": 1.747,
-      "ema12_1130": 1918.2191,
-      "ema26_1130": 1918.1564,
-      "shares": 500,
-      "sl": 1904.3,
-      "tp": 2028.3,
-      "trail_trigger": 1942.2,
-      "risk_jpy": 4620,
-      "notional_jpy": 956750,
-      "tradable": true,
-      "atr_confirm": 5.32,
-      "sl_basis": "12:30確認足",
-      "sl_exact": 1904.3,
-      "sl_order": 1904.0,
-      "tick": 0.5,
-      "last_price": 1913.0,
-      "last_price_time_min": 920,
-      "last_price_in_order_window": false,
-      "entry_block": null,
-      "entry_warn_below_zenba_low": null,
-      "has_1130_bar": true,
-      "value_approx_jpy": 7749793462,
-      "day_high": 1947.0,
-      "pm_high": 1927.5,
-      "pm_closes": {
-        "750": 1922.0,
-        "755": 1925.0,
-        "760": 1921.0
       },
       "優先順位": 10
     },
@@ -561,7 +555,7 @@
       "entry_block": null,
       "entry_warn_below_zenba_low": null,
       "has_1130_bar": true,
-      "value_approx_jpy": 7669757038,
+      "value_approx_jpy": 5486236000,
       "day_high": 1740.0,
       "pm_high": 1737.5,
       "pm_closes": {
@@ -570,6 +564,57 @@
         "760": 1734.5
       },
       "優先順位": 11
+    },
+    {
+      "code4": "8308",
+      "name": "りそな",
+      "区分": "緑",
+      "sector": "銀行",
+      "financial": true,
+      "no_market_order": false,
+      "前引け値": 1913.5,
+      "前場安値": 1910.0,
+      "前場高値": 1947.0,
+      "atr14": 5.07,
+      "hist_1130": -1.6841,
+      "gc_state": "負",
+      "d1_sign": "-",
+      "d2_sign": "-",
+      "momentum_hint": -1.6841,
+      "gc_price": 1939.39,
+      "mom_price": 1913.0,
+      "decision_price": 1939.39,
+      "needs_mom_check": false,
+      "signal_1130": 1.7466,
+      "ema12_1130": 1918.2191,
+      "ema26_1130": 1918.1567,
+      "shares": 500,
+      "sl": 1904.3,
+      "tp": 2028.3,
+      "trail_trigger": 1942.2,
+      "risk_jpy": 4620,
+      "notional_jpy": 956750,
+      "tradable": true,
+      "atr_confirm": 5.32,
+      "sl_basis": "12:30確認足",
+      "sl_exact": 1904.3,
+      "sl_order": 1904.0,
+      "tick": 0.5,
+      "last_price": 1913.0,
+      "last_price_time_min": 920,
+      "last_price_in_order_window": false,
+      "entry_block": null,
+      "entry_warn_below_zenba_low": null,
+      "has_1130_bar": true,
+      "value_approx_jpy": 5322772412,
+      "day_high": 1947.0,
+      "pm_high": 1927.5,
+      "pm_closes": {
+        "750": 1922.0,
+        "755": 1925.0,
+        "760": 1921.0
+      },
+      "優先順位": 12
     },
     {
       "code4": "5713",
@@ -582,18 +627,18 @@
       "前場安値": 6201.0,
       "前場高値": 6402.0,
       "atr14": 21.93,
-      "hist_1130": -9.0234,
+      "hist_1130": -9.022,
       "gc_state": "負",
       "d1_sign": "+",
       "d2_sign": "+",
-      "momentum_hint": -9.0234,
-      "gc_price": 6326.96,
+      "momentum_hint": -9.022,
+      "gc_price": 6326.94,
       "mom_price": 6185.57,
-      "decision_price": 6326.96,
+      "decision_price": 6326.94,
       "needs_mom_check": false,
-      "signal_1130": -9.7834,
-      "ema12_1130": 6231.3125,
-      "ema26_1130": 6250.1193,
+      "signal_1130": -9.7894,
+      "ema12_1130": 6231.313,
+      "ema26_1130": 6250.1244,
       "shares": 100,
       "sl": 6179.1,
       "tp": 6575.2,
@@ -612,7 +657,7 @@
       "entry_block": null,
       "entry_warn_below_zenba_low": null,
       "has_1130_bar": true,
-      "value_approx_jpy": 6760316000,
+      "value_approx_jpy": 5133809750,
       "day_high": 6402.0,
       "pm_high": 6243.0,
       "pm_closes": {
@@ -620,7 +665,7 @@
         "755": 6235.0,
         "760": 6230.0
       },
-      "優先順位": 12
+      "優先順位": 13
     },
     {
       "code4": "7182",
@@ -663,7 +708,7 @@
       "entry_block": null,
       "entry_warn_below_zenba_low": null,
       "has_1130_bar": true,
-      "value_approx_jpy": 5647569825,
+      "value_approx_jpy": 3924606025,
       "day_high": 2821.0,
       "pm_high": 2784.0,
       "pm_closes": {
@@ -671,7 +716,7 @@
         "755": 2780.0,
         "760": 2782.5
       },
-      "優先順位": 13
+      "優先順位": 14
     },
     {
       "code4": "8309",
@@ -714,7 +759,7 @@
       "entry_block": null,
       "entry_warn_below_zenba_low": null,
       "has_1130_bar": true,
-      "value_approx_jpy": 5609648562,
+      "value_approx_jpy": 3703084812,
       "day_high": 1621.0,
       "pm_high": 1606.0,
       "pm_closes": {
@@ -722,7 +767,7 @@
         "755": 1602.5,
         "760": 1603.5
       },
-      "優先順位": 14
+      "優先順位": 15
     },
     {
       "code4": "8630",
@@ -734,19 +779,19 @@
       "前引け値": 6880.0,
       "前場安値": 6831.0,
       "前場高値": 6907.0,
-      "atr14": 10.43,
-      "hist_1130": 1.2149,
+      "atr14": 10.36,
+      "hist_1130": 1.2101,
       "gc_state": "正",
       "d1_sign": "-",
       "d2_sign": "-",
-      "momentum_hint": 1.2149,
-      "gc_price": 6864.63,
-      "mom_price": 6883.66,
-      "decision_price": 6883.66,
+      "momentum_hint": 1.2101,
+      "gc_price": 6864.79,
+      "mom_price": 6883.75,
+      "decision_price": 6883.75,
       "needs_mom_check": true,
-      "signal_1130": 10.6033,
-      "ema12_1130": 6868.8815,
-      "ema26_1130": 6857.0634,
+      "signal_1130": 10.6326,
+      "ema12_1130": 6868.9604,
+      "ema26_1130": 6857.1177,
       "shares": 100,
       "sl": 6810.4,
       "tp": 7292.8,
@@ -754,7 +799,7 @@
       "risk_jpy": 6964,
       "notional_jpy": 688000,
       "tradable": true,
-      "atr_confirm": 13.36,
+      "atr_confirm": 13.29,
       "sl_basis": "12:30確認足",
       "sl_exact": 6810.4,
       "sl_order": 6810.0,
@@ -765,7 +810,7 @@
       "entry_block": null,
       "entry_warn_below_zenba_low": null,
       "has_1130_bar": true,
-      "value_approx_jpy": 4836475500,
+      "value_approx_jpy": 3501579925,
       "day_high": 6943.0,
       "pm_high": 6943.0,
       "pm_closes": {
@@ -773,7 +818,7 @@
         "755": 6930.0,
         "760": 6935.0
       },
-      "優先順位": 15
+      "優先順位": 16
     },
     {
       "code4": "5108",
@@ -816,7 +861,7 @@
       "entry_block": null,
       "entry_warn_below_zenba_low": null,
       "has_1130_bar": true,
-      "value_approx_jpy": 3786656100,
+      "value_approx_jpy": 2911871550,
       "day_high": 4314.0,
       "pm_high": 4314.0,
       "pm_closes": {
@@ -824,7 +869,7 @@
         "755": 4287.0,
         "760": 4288.0
       },
-      "優先順位": 16
+      "優先順位": 17
     },
     {
       "code4": "5711",
@@ -867,7 +912,7 @@
       "entry_block": null,
       "entry_warn_below_zenba_low": null,
       "has_1130_bar": true,
-      "value_approx_jpy": 2619878200,
+      "value_approx_jpy": 2009936700,
       "day_high": 3853.0,
       "pm_high": 3795.0,
       "pm_closes": {
@@ -875,7 +920,7 @@
         "755": 3786.0,
         "760": 3788.0
       },
-      "優先順位": 17
+      "優先順位": 18
     },
     {
       "code4": "8729",
@@ -918,7 +963,7 @@
       "entry_block": null,
       "entry_warn_below_zenba_low": null,
       "has_1130_bar": true,
-      "value_approx_jpy": 2287274446,
+      "value_approx_jpy": 1601391938,
       "day_high": 144.7,
       "pm_high": 144.7,
       "pm_closes": {
@@ -926,7 +971,7 @@
         "755": 143.7,
         "760": 143.6
       },
-      "優先順位": 18
+      "優先順位": 19
     },
     {
       "code4": "8795",
@@ -969,7 +1014,7 @@
       "entry_block": null,
       "entry_warn_below_zenba_low": null,
       "has_1130_bar": true,
-      "value_approx_jpy": 2198307425,
+      "value_approx_jpy": 1486014900,
       "day_high": 4582.0,
       "pm_high": 4571.0,
       "pm_closes": {
@@ -977,7 +1022,7 @@
         "755": 4547.0,
         "760": 4551.0
       },
-      "優先順位": 19
+      "優先順位": 20
     },
     {
       "code4": "5101",
@@ -1020,7 +1065,7 @@
       "entry_block": null,
       "entry_warn_below_zenba_low": null,
       "has_1130_bar": true,
-      "value_approx_jpy": 1642888500,
+      "value_approx_jpy": 1202572375,
       "day_high": 7524.0,
       "pm_high": 7471.0,
       "pm_closes": {
@@ -1028,7 +1073,7 @@
         "755": 7423.0,
         "760": 7452.0
       },
-      "優先順位": 20
+      "優先順位": 21
     },
     {
       "code4": "5714",
@@ -1041,18 +1086,18 @@
       "前場安値": 7534.0,
       "前場高値": 7690.0,
       "atr14": 21.0,
-      "hist_1130": -6.3141,
+      "hist_1130": -6.3,
       "gc_state": "負",
       "d1_sign": "+",
       "d2_sign": "+",
-      "momentum_hint": -6.3141,
-      "gc_price": 7659.95,
-      "mom_price": 7561.01,
-      "decision_price": 7659.95,
+      "momentum_hint": -6.3,
+      "gc_price": 7659.77,
+      "mom_price": 7561.05,
+      "decision_price": 7659.77,
       "needs_mom_check": false,
-      "signal_1130": 2.8728,
-      "ema12_1130": 7583.994,
-      "ema26_1130": 7587.4352,
+      "signal_1130": 2.8804,
+      "ema12_1130": 7583.9689,
+      "ema26_1130": 7587.3885,
       "shares": 100,
       "sl": 7511.3,
       "tp": 8026.3,
@@ -1071,7 +1116,7 @@
       "entry_block": null,
       "entry_warn_below_zenba_low": null,
       "has_1130_bar": true,
-      "value_approx_jpy": 2530023175,
+      "value_approx_jpy": 2530015875,
       "day_high": 7690.0,
       "pm_high": 7581.0,
       "pm_closes": {
@@ -1079,7 +1124,7 @@
         "755": 7560.0,
         "760": 7551.0
       },
-      "優先順位": 21
+      "優先順位": 22
     },
     {
       "code4": "5105",
@@ -1122,7 +1167,7 @@
       "entry_block": null,
       "entry_warn_below_zenba_low": null,
       "has_1130_bar": true,
-      "value_approx_jpy": 860751950,
+      "value_approx_jpy": 860750700,
       "day_high": 4150.0,
       "pm_high": 4150.0,
       "pm_closes": {
@@ -1130,7 +1175,7 @@
         "755": 4100.0,
         "760": 4101.0
       },
-      "優先順位": 22
+      "優先順位": 23
     },
     {
       "code4": "7181",
@@ -1173,7 +1218,7 @@
       "entry_block": null,
       "entry_warn_below_zenba_low": null,
       "has_1130_bar": true,
-      "value_approx_jpy": 821151525,
+      "value_approx_jpy": 601044725,
       "day_high": 1735.5,
       "pm_high": 1725.0,
       "pm_closes": {
@@ -1181,7 +1226,7 @@
         "755": 1719.5,
         "760": 1719.0
       },
-      "優先順位": 23
+      "優先順位": 24
     },
     {
       "code4": "5110",
@@ -1224,7 +1269,7 @@
       "entry_block": null,
       "entry_warn_below_zenba_low": null,
       "has_1130_bar": true,
-      "value_approx_jpy": 564975525,
+      "value_approx_jpy": 564975325,
       "day_high": 1959.0,
       "pm_high": 1959.0,
       "pm_closes": {
@@ -1232,7 +1277,7 @@
         "755": 1946.0,
         "760": 1947.0
       },
-      "優先順位": 24
+      "優先順位": 25
     },
     {
       "code4": "9301",
@@ -1283,7 +1328,7 @@
         "755": 1299.5,
         "760": 1299.5
       },
-      "優先順位": 25
+      "優先順位": 26
     },
     {
       "code4": "9364",
@@ -1326,7 +1371,7 @@
       "entry_block": null,
       "entry_warn_below_zenba_low": null,
       "has_1130_bar": true,
-      "value_approx_jpy": 259683175,
+      "value_approx_jpy": 207632225,
       "day_high": 4887.0,
       "pm_high": 4887.0,
       "pm_closes": {
@@ -1334,7 +1379,7 @@
         "755": 4863.0,
         "760": 4867.0
       },
-      "優先順位": 26
+      "優先順位": 27
     },
     {
       "code4": "9302",
@@ -1377,7 +1422,7 @@
       "entry_block": null,
       "entry_warn_below_zenba_low": null,
       "has_1130_bar": true,
-      "value_approx_jpy": 113689750,
+      "value_approx_jpy": 113698650,
       "day_high": 3286.0,
       "pm_high": 3278.0,
       "pm_closes": {
@@ -1385,7 +1430,7 @@
         "755": 3269.0,
         "760": 3271.0
       },
-      "優先順位": 27
+      "優先順位": 28
     }
   ]
 }
